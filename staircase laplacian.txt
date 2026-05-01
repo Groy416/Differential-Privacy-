@@ -1,0 +1,5 @@
+The goal of adding discrete staircase Laplacian noise is to ensure that the noise added to the data is not continuous but rather consists of distinct levels or steps. By rounding the generated Laplacian noise to the nearest integer (or to the nearest multiple of a specified step size), we create a staircase effect where the noise can only take on certain values.
+
+Rounding allows you to control the granularity of the noise. For example, if you round to the nearest integer, the noise can only take on integer values. If you round to the nearest multiple of a specified step size, you can control how "stepped" the noise is. This can be particularly useful in applications where you want to maintain a certain level of precision or granularity in the data.
+
+By rounding the noise, you reduce the variability of the noise added to the data. This can help in scenarios where you want to ensure that the noise does not introduce too much randomness, which could otherwise distort the underlying data significantly.
